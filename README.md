@@ -1,3 +1,3 @@
 # fullstack-internship-dhyey
 this is my repository <br>
-Author -Dhyey
+Author -Dhyey(full stack developer)
